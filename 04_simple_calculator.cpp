@@ -23,8 +23,12 @@ int main()
 
     case '-':cout<<x-y;
         break;
+
+    case '%':cout<<int(x)%int (y);
+        break;
     default:
         break;
     }
+    
     return 0;
 }
